@@ -1,6 +1,6 @@
 # UPDetox: Dopamine Planner
 
-> **Student Project for CMSC 18 (S.Y. 2026–2027), University of the Philippines Mindanao.** Developed by Group 2 under the Department of Mathematics, Physics, and Computer Science, College of Science and Mathematics.
+> **Student Project for CMSC 18: Computer Science I.** Developed by Group 2 under the Department of Mathematics, Physics, and Computer Science, College of Science and Mathematics.
 
 A menu-driven C console application that analyzes student short-form video consumption habits, quantifies attention fragmentation, and generates personalized daily app limits and Pomodoro study schedules.
 
@@ -74,10 +74,6 @@ No open-source license has been applied to this repository yet. Developed strict
 
 ## Authors
 
-**Group 2 — CMSC 18 (S.Y. 2026–2027), Inst. Zazheska D. Lorenzo**
-- John Cedric M. Amodia
-- Ali R. Goyena
-- Justine Abisha B. Ong
-- Jhouie J. Patron
-- Ivan James R. Sargado
-- Khristen Yllene B. Tan
+**Group 2 — CMSC 18**
+Cedric Amodia, Ali Goyena, Abisha Ong, Jhouie Patron, Ivan Sargado, and Khristen Tan
+1st Year, Bachelor of Science in Computer Science
