@@ -75,5 +75,7 @@ No open-source license has been applied to this repository yet. Developed strict
 ## Authors
 
 **Group 2 — CMSC 18**
+
 Cedric Amodia, Ali Goyena, Abisha Ong, Jhouie Patron, Ivan Sargado, and Khristen Tan
+
 1st Year, Bachelor of Science in Computer Science
