@@ -72,8 +72,8 @@ In accordance with academic integrity standards, Google Gemini was utilized duri
 
 No open-source license has been applied to this repository yet. Developed strictly for academic submission in CMSC 18 at the University of the Philippines Mindanao.
 
-## Authors
+## Developers
 
 **Group 2 — CMSC 18**  
-Cedric Amodia, Ali Goyena, Abisha Ong, Jhouie Patron, Ivan Sargado, and Khristen Tan  
+Abisha Ong and Khristen Tan  
 1st Year, Bachelor of Science in Computer Science
