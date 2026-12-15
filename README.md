@@ -75,5 +75,5 @@ No open-source license has been applied to this repository yet. Developed strict
 ## Developers
 
 **Group 2 — CMSC 18**  
-Abisha Ong and Khristen Tan  
+Ali Goyena, Abisha Ong, and Khristen Tan  
 1st Year, Bachelor of Science in Computer Science
